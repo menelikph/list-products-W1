@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛒 Product List App
 
-## Getting Started
+## 📖 User Story
 
-First, run the development server:
+**As an** administrator user  
+**I want** to display the list of products registered in the system  
+**So that** I can verify each product’s details such as name, price, quantity, brand, category, image, and status.  
+
+---
+
+## ✅ Acceptance Criteria
+
+- Products must be rendered to the DOM using the `.map()` method.  
+- Each product card must display at least:  
+  - SKU  
+  - Name  
+  - Brand  
+  - Price (formatted with currency)  
+  - Quantity  
+  - Category  
+  - Product Image  
+  - Status (*active/inactive*)  
+- If the list is empty, show the message:  
+  👉 *"No products available"*  
+- The rendering must be based on the provided `Product` interface.  
+- The design should be responsive and visually clean using **Tailwind CSS**.  
+
+---
+
+## 🎯 Definition of Done
+
+- The application runs without errors using `npm run dev`.  
+- A **list of products** is displayed as modern styled cards.  
+- Each card includes an image, details, and a status badge.  
+- If no products exist, a friendly message is shown.  
+- Code is organized into **components, interfaces, and data files**.  
+- The UI is responsive and readable across devices.  
+
+---
+
+## 🛠 Tech Stack
+
+- **Next.js** (React Framework)  
+- **TypeScript** (Static typing)  
+- **Tailwind CSS** (Utility-first CSS framework)  
+
+---
+
+## 📂 Project Structure
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+src/
+├── components/
+│   └── ProductCard.tsx     # Reusable card component
+├── data/
+│   └── products.ts         # Mock product list
+├── interfaces/
+│   └── product.ts          # Product interface definition
+├── pages/
+│   └── index.tsx           # Renders the product list
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ▶️ Getting Started
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/product-list-app.git
+   cd product-list-app
+   ```
 
-## Learn More
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+4. Open in the browser:
+   👉 [http://localhost:3000](http://localhost:3000)  
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🔮 Future Enhancements
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Connect to a **real API** instead of mock data.  
+- Add **CRUD operations** (create, update, delete products).  
+- Implement **search and filter** by name, brand, or category.  
+- Add **authentication and roles** (e.g., Admin vs Customer).  
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+✨ This project delivers the **MVP for a product catalog** based on a user story approach, ensuring clarity, testability, and scalability.  
